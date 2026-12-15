@@ -1,0 +1,21 @@
+# Java / Maven / Spring Boot
+target/
+*.jar
+*.war
+application-local.properties
+application-local.yml
+
+# Android / Gradle
+*.apk
+*.aab
+.gradle/
+build/
+local.properties
+captures/
+
+# IDEs e Sistema
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
