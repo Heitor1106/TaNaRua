@@ -48,3 +48,20 @@ O **Tá na Rua** é uma solução mobile full-stack voltada para zeladoria urban
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
 * **SGBD em Nuvem:** PostgreSQL hospedado no Supabase com políticas de isolamento de acesso (*Row Level Security* — RLS).
+
+
+
+---
+
+## Equipe
+
+| Integrante | Função |
+| :--- | :--- |
+| **Brenda Rafaely** | Documentação |
+| **Daniel Oliveira** | Desenvolvedor Front-End |
+| **Dheferson Silva** | Design e Prototipação de Telas |
+| **Heitor da Silva** | Desenvolvedor Back-End, Modelagem de banco de dados |
+| **José Carlos** | Documentação |
+| **Leonardo Vieira** | Design e Prototipação de Telas |
+| **Marcos Victor** | Documentação |
+| **Yasmim Victória** | Documentação |
