@@ -22,16 +22,29 @@ O **Tá na Rua** é uma solução mobile full-stack voltada para zeladoria urban
 ## Tecnologias Utilizadas
 
 ### Aplicativo Mobile (`TaNaRua`)
-* **Linguagem:** Kotlin
-* **Interface:** Jetpack Compose (Material 3)
-* **Mapas e Localização:** Google Maps SDK for Android e Google Play Services Location (GPS / Geocoder)
-* **Comunicação HTTP:** Retrofit e OkHttp (com interceptador de token JWT)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Google Maps](https://img.shields.io/badge/Google%20Maps-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Retrofit & OkHttp](https://img.shields.io/badge/Retrofit%20%26%20OkHttp-009688?style=for-the-badge&logo=square&logoColor=white)
+
+* **Linguagem e Interface:** Kotlin com Jetpack Compose (Material 3).
+* **Mapas e Localização:** Google Maps SDK for Android e Google Play Services Location (GPS / Geocoder).
+* **Comunicação HTTP:** Retrofit e OkHttp com interceptador de autenticação JWT.
 
 ### Back-end (`tanarua-api`)
-* **Linguagem e Framework:** Java e Spring Boot
-* **Segurança:** Spring Security com autenticação baseada em JWT (JSON Web Token)
-* **Persistência de Dados:** Spring Data JPA / Hibernate
-* **Build e Dependências:** Maven
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+
+* **Framework e Linguagem:** Java com Spring Boot e gerenciamento de dependências via Maven.
+* **Segurança:** Spring Security com autenticação stateless via JSON Web Token (JWT).
+* **Persistência:** Spring Data JPA / Hibernate.
 
 ### Banco de Dados
-* **SGBD:** PostgreSQL em nuvem (Supabase) com políticas de isolamento de acesso (Row Level Security — RLS)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+
+* **SGBD em Nuvem:** PostgreSQL hospedado no Supabase com políticas de isolamento de acesso (*Row Level Security* — RLS).
